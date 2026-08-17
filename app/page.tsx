@@ -2,9 +2,9 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Check, Copy, Shield, Laptop, Zap, Globe } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Copy } from "lucide-react";
 
-export default function DirectLandingPage() {
+export default function PortfolioStyleLandingPage() {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
@@ -14,7 +14,7 @@ export default function DirectLandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#000000] text-[#EDEDED] flex flex-col justify-between selection:bg-white selection:text-black relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#000000] text-[#EDEDED] flex flex-col justify-between selection:bg-white selection:text-black relative overflow-x-hidden font-sans">
       
       {/* ─── TOP RIGHT BLENDED NAVBAR ─── */}
       <header className="fixed top-0 inset-x-0 z-50 bg-[#000000]/80 backdrop-blur-xl border-b border-[rgba(255,255,255,0.06)]">
@@ -53,7 +53,7 @@ export default function DirectLandingPage() {
 
             <Link 
               href="/docs/01-quickstart" 
-              className="text-xs sm:text-sm px-4 py-2 rounded-lg bg-white text-black font-bold hover:bg-[#D4D4D8] transition-all flex items-center gap-1.5 shadow-[0_0_20px_rgba(255,255,255,0.15)]"
+              className="text-xs sm:text-sm px-4 py-2 rounded-lg bg-white text-black font-semibold hover:bg-[#D4D4D8] transition-all flex items-center gap-1.5 shadow-[0_0_20px_rgba(255,255,255,0.15)]"
             >
               <span>Get Started</span>
               <ArrowRight size={12} />
@@ -74,9 +74,10 @@ export default function DirectLandingPage() {
           <span className="text-white">v1.4.0</span>
         </div>
 
-        {/* Direct, Plain-English Headline */}
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.06] mb-6 max-w-4xl">
-          Turn your everyday devices into an AI supercomputer.
+        {/* High-Contrast Hero Title */}
+        <h1 className="text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight text-white leading-[1.05] mb-6 max-w-4xl">
+          Distributed AI. <br />
+          <span className="text-[#666666] font-normal">In the browser.</span>
         </h1>
 
         {/* Direct, Non-Techy Subhead */}

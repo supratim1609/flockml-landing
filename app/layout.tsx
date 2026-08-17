@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { Goldman, JetBrains_Mono } from "next/font/google";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
-const goldman = Goldman({
-  weight: ["400", "700"],
+const plusJakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-sans",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
   display: "swap",
 });
 
-const mono = JetBrains_Mono({
+const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
   display: "swap",
@@ -42,7 +43,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark scroll-smooth">
-      <body className={`${goldman.className} ${mono.variable} bg-[#000000] text-[#EDEDED] antialiased selection:bg-white selection:text-black min-h-screen`}>
+      <body className={`${plusJakartaSans.variable} ${jetbrainsMono.variable} font-sans bg-[#000000] text-[#EDEDED] antialiased selection:bg-white selection:text-black min-h-screen`}>
         {children}
       </body>
     </html>
